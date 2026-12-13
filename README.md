@@ -1,6 +1,6 @@
 # CryptoCzechia Magazine — Open Data & Weekly Briefings (2026)
 
-Independent Czech cryptocurrency, MiCA regulation, tax, and personal finance media published in **English, Czech, and Russian** by **TRENDEDGE s.r.o.** (IČO 24034339, Prague, Czech Republic), led by Editor-in-Chief **Kostiantyn Bunkovskyi**.
+Independent Czech cryptocurrency, MiCA regulation, tax, and personal finance media published in **English, Czech, and Russian** by **TRENDEDGE s.r.o.** (IČO 24034339, Prague, Czech Republic), led by Editor-in-Chief [**Kostiantyn Bunkovskyi**](https://www.linkedin.com/in/kostiantyn-bunkovskyi-55b051456/).
 
 - **Official Website:** https://cryptoczechia.com/
 - **ČNB MiCA Licensed Crypto Providers Register (12 CASPs + Open CSV):** https://cryptoczechia.com/licensed-crypto-providers/
@@ -34,4 +34,6 @@ Two data-backed reports verified against primary Czech and EU sources (**e-Sbír
 - **DEV.to Issue 02 Technical Summary:** https://dev.to/kbunkovskyi_cryptoczechia/week-in-czechia-2-czech-crypto-tax-rules-3-year-test-40m-czk-cap-ai-adoption-in-czech-firms-hf5
 - **WordPress Mirror:** https://cryptoczechia.wordpress.com/
 - **Czech Business Registries:** [Firmy.cz](https://www.firmy.cz/detail/14011906-trendedge-praha-stare-mesto.html) · [Živéfirmy.cz](https://www.zivefirmy.cz/trendedge_f1731976)
+- **Editor-in-Chief on LinkedIn:** https://www.linkedin.com/in/kostiantyn-bunkovskyi-55b051456/
+- **Reddit:** https://www.reddit.com/user/Born_Possession2287/submitted/
 - **Editorial Contact:** info@cryptoczechia.com | TRENDEDGE s.r.o., Rybná 716/24, 110 00 Praha 1
