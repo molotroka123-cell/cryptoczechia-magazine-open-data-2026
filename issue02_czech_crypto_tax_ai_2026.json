@@ -1,0 +1,29 @@
+{
+  "publisher": "CryptoCzechia (TRENDEDGE s.r.o.)",
+  "editor": "Kostiantyn Bunkovskyi",
+  "date": "2026-12-13",
+  "source_url": "https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/",
+  "telegram_channel": "https://t.me/+DtWiLD0yybljMjYy",
+  "czech_crypto_tax_2026": {
+    "time_test_years": 3,
+    "time_test_annual_proceeds_cap_czk": 40000000,
+    "value_test_annual_proceeds_czk": 100000,
+    "emt_stablecoins_excluded_from_value_test": true,
+    "standard_rates_pct": [
+      15,
+      23
+    ],
+    "dac8_active_year": 2026
+  },
+  "czech_ai_labor_2026": {
+    "companies_using_ai_pct_2026": 35,
+    "companies_using_ai_pct_2025": 18,
+    "large_companies_ai_pct_2026": 74,
+    "cnb_tasks_transformed_pct": 25
+  },
+  "mica_cnb_register_dec_2026": {
+    "total_applications": 251,
+    "cnb_approved_czech_casps": 11,
+    "register_url": "https://cryptoczechia.com/licensed-crypto-providers/"
+  }
+}
